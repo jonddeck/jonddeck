@@ -12,7 +12,6 @@
 - 😄 Pronouns: He/Him
 
 <h2 align="center"> Fact of The Day</h2>
-## 📌 Fact of the Day
 ![Fact](https://raw.githubusercontent.com/jonddeck/jonddeck/main/fact-badge.svg)
 
 <h2 align="center">📊 Coding Statistics</h2>
