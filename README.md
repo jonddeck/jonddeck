@@ -3,6 +3,8 @@
 </p>
 -->
 
+<img src="https://bing.biturl.top/?format=image" />   
+
 <h2 align="center"> About me</h2>
 
 - 💬 Ask me about: IoT
