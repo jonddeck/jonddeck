@@ -16,6 +16,7 @@ jobs:
       - name: Fetch fact & generate SVG
         run: |
           FACT=$(curl -s "https://facts.bobthecow.org/random" | python3 -c "import sys,json; print(json.load(sys.stdin)['fact'])")
+          export FACT
 
           python3 <<'PY'
           import os, html, math
@@ -58,9 +59,6 @@ jobs:
           with open("fact-badge.svg", "w") as f:
             f.write(svg)
           PY
-        env:
-          FACT: ""
-
       - name: Fix FACT env (workaround for multi-line)
         run: |
           # Re-fetch if FACT was empty (edge case)
