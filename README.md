@@ -12,12 +12,7 @@
 - 😄 Pronouns: He/Him
 
 <h2 align="center"> Fact of The Day</h2>
-<iframe
-  src="https://factfacts.com/widget.php?style=dark&auto=1&cat=science"
-  width="400" height="280"
-  style="border:none;border-radius:16px;"
-  loading="lazy">
-</iframe>
+![Fact of the Day](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fuselessfacts.jsph.pl%2Fapi%2Fv2%2Ffacts%2Ftoday&query=$.text&label=Fact&color=blue)   
 
 <h2 align="center">📊 Coding Statistics</h2>
 <p align="center">
