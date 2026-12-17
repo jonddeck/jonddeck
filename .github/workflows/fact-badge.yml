@@ -1,0 +1,107 @@
+name: Daily Fact Badge
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch fact & generate SVG
+        run: |
+          FACT=$(curl -s "https://facts.bobthecow.org/random" | python3 -c "import sys,json; print(json.load(sys.stdin)['fact'])")
+
+          python3 <<'PY'
+          import os, html, math
+
+          fact = os.environ["FACT"]
+          label = "Fact"
+          color = "#007ec6"  # shields blue
+          font_size = 14
+          padding = 8
+          char_width = 8.4  # approximate px per char in monospace
+
+          # Truncate if too long
+          max_chars = 50
+          if len(fact) > max_chars:
+            fact = fact[:max_chars - 1] + "…"
+
+          esc = html.escape(fact, quote=True)
+
+          label_w = padding * 2 + len(label) * char_width
+          msg_w = padding * 2 + len(fact) * char_width
+          total_w = math.ceil(label_w + msg_w)
+          h = 28
+
+          svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="{h}">
+  <defs>
+    <linearGradient id="s" x2="0" y2="100%">
+      <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
+      <stop offset="1" stop-opacity=".1"/>
+    </linearGradient>
+  </defs>
+  <rect width="100%" height="100%" rx="4" fill="#555"/>
+  <rect width="{math.ceil(label_w)}" height="100%" rx="4" fill="#555"/>
+  <rect x="{math.ceil(label_w)-4}" width="4" height="100%" fill="{color}"/>
+  <rect x="{math.ceil(label_w)}" width="{math.ceil(msg_w)}" height="100%" rx="4" fill="{color}"/>
+  <rect width="100%" height="100%" rx="4" fill="url(#s)"/>
+  <text x="{label_w/2}" y="18" fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Arial,sans-serif" font-size="{font_size}" font-weight="600">{html.escape(label)}</text>
+  <text x="{math.ceil(label_w) + msg_w/2}" y="18" fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Arial,sans-serif" font-size="{font_size}" font-weight="600">{esc}</text>
+</svg>'''
+
+          with open("fact-badge.svg", "w") as f:
+            f.write(svg)
+          PY
+        env:
+          FACT: ""
+
+      - name: Fix FACT env (workaround for multi-line)
+        run: |
+          # Re-fetch if FACT was empty (edge case)
+          if [ ! -f fact-badge.svg ] || grep -q "Failed" fact-badge.svg 2>/dev/null; then
+            FACT=$(curl -s "https://facts.bobthecow.org/random" | python3 -c "import sys,json; print(json.load(sys.stdin)['fact'])")
+            export FACT
+            python3 <<'PY'
+            import os, html, math
+            fact = os.environ.get("FACT", "No fact available")
+            label = "Fact"
+            color = "#007ec6"
+            font_size = 14
+            padding = 8
+            char_width = 8.4
+            max_chars = 50
+            if len(fact) > max_chars:
+                fact = fact[:max_chars - 1] + "…"
+            esc = html.escape(fact, quote=True)
+            label_w = padding * 2 + len(label) * char_width
+            msg_w = padding * 2 + len(fact) * char_width
+            total_w = math.ceil(label_w + msg_w)
+            h = 28
+            svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="{h}">
+  <defs><linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient></defs>
+  <rect width="100%" height="100%" rx="4" fill="#555"/>
+  <rect width="{math.ceil(label_w)}" height="100%" rx="4" fill="#555"/>
+  <rect x="{math.ceil(label_w)-4}" width="4" height="100%" fill="{color}"/>
+  <rect x="{math.ceil(label_w)}" width="{math.ceil(msg_w)}" height="100%" rx="4" fill="{color}"/>
+  <rect width="100%" height="100%" rx="4" fill="url(#s)"/>
+  <text x="{label_w/2}" y="18" fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Arial,sans-serif" font-size="{font_size}" font-weight="600">{html.escape(label)}</text>
+  <text x="{math.ceil(label_w) + msg_w/2}" y="18" fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Arial,sans-serif" font-size="{font_size}" font-weight="600">{esc}</text>
+</svg>'''
+            with open("fact-badge.svg", "w") as f:
+                f.write(svg)
+            PY
+          fi
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fact-badge.svg
+          git diff --cached --quiet || git commit -m "badge: update fact of the day"
+          git push   

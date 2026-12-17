@@ -13,7 +13,7 @@
 
 <h2 align="center"> Fact of The Day</h2>
 ## 📌 Fact of the Day
-[![Fact of the Day →](https://img.shields.io/badge/📌_Fact_of_the_Day-view-blue?style=for-the-badge)](https://jonddeck.github.io/jonddeck/factoftheday.html)   
+![Fact](https://raw.githubusercontent.com/jonddeck/jonddeck/main/fact-badge.svg)
 
 <h2 align="center">📊 Coding Statistics</h2>
 <p align="center">
