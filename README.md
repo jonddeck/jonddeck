@@ -12,7 +12,8 @@
 - 😄 Pronouns: He/Him
 
 <h2 align="center"> Fact of The Day</h2>
-![Fact of the Day](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fuselessfacts.jsph.pl%2Fapi%2Fv2%2Ffacts%2Ftoday&query=$.text&label=Fact&color=blue)   
+## 📌 Fact of the Day
+[![Fact of the Day →](https://img.shields.io/badge/📌_Fact_of_the_Day-view-blue?style=for-the-badge)](https://jonddeck.github.io/jonddeck/factoftheday.html)   
 
 <h2 align="center">📊 Coding Statistics</h2>
 <p align="center">
