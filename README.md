@@ -10,7 +10,14 @@
 - 💬 Ask me about: IoT
 - 📫 reach me: via mail
 - 😄 Pronouns: He/Him
-- ⚡ Fun fact: The first robot was a Flying Pigeon,  a steam-powered wooden bird built by Greek philosopher Archytas of Tarentum around 400 BC. It's recognized by Guinness World Records as the first robot ever. 
+
+<h2 align="center"> Fact of The Day</h2>
+<iframe
+  src="https://factfacts.com/widget.php?style=dark&auto=1&cat=science"
+  width="400" height="280"
+  style="border:none;border-radius:16px;"
+  loading="lazy">
+</iframe>
 
 <h2 align="center">📊 Coding Statistics</h2>
 <p align="center">
