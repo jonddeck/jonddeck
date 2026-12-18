@@ -49,7 +49,7 @@ jobs:
           label_w = padding * 2 + len(label) * char_width
           msg_w = padding * 2 + len(fact) * char_width
           total_w = math.ceil(label_w + msg_w)
-          h = 18
+          h = 28
 
           svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="{h}">
             <defs>
