@@ -22,10 +22,15 @@ jobs:
           import math
 
           try:
-              req = urllib.request.urlopen("https://facts.bobthecow.org/random", timeout=10)
+              req_obj = urllib.request.Request(
+                  "https://facts.bobthecow.org/random",
+                  headers={"User-Agent": "GitHub-Action-BadgeBot/1.0"}
+              )
+              req = urllib.request.urlopen(req_obj, timeout=10)
               data = json.loads(req.read().decode("utf-8"))
               fact = data.get("fact", "No fact available")
           except Exception as e:
+              print(f"Error fetching fact: {e}")
               fact = "Failed to fetch fact"
 
           label = "Fact"
