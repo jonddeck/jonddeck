@@ -35,12 +35,12 @@ jobs:
 
           label = "Fact"
           color = "#007ec6"  # shields blue
-          font_size = 14
+          font_size = 11
           padding = 8
           char_width = 8.4  # approximate px per char in monospace
 
           # Truncate if too long
-          max_chars = 50
+          max_chars = 200
           if len(fact) > max_chars:
               fact = fact[:max_chars - 1] + "…"
 
@@ -49,7 +49,7 @@ jobs:
           label_w = padding * 2 + len(label) * char_width
           msg_w = padding * 2 + len(fact) * char_width
           total_w = math.ceil(label_w + msg_w)
-          h = 28
+          h = 18
 
           svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="{h}">
             <defs>
