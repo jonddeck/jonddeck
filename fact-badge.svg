@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1746" height="28">
+<svg xmlns="http://www.w3.org/2000/svg" width="1049" height="28">
   <defs>
     <linearGradient id="s" x2="0" y2="100%">
       <stop offset="0" stop-color="#bbb" stop-opacity=".1"/>
@@ -8,8 +8,8 @@
   <rect width="100%" height="100%" rx="4" fill="#555"/>
   <rect width="50" height="100%" rx="4" fill="#555"/>
   <rect x="46" width="4" height="100%" fill="#007ec6"/>
-  <rect x="50" width="1696" height="100%" rx="4" fill="#007ec6"/>
+  <rect x="50" width="999" height="100%" rx="4" fill="#007ec6"/>
   <rect width="100%" height="100%" rx="4" fill="url(#s)"/>
   <text x="24.8" y="18" fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Arial,sans-serif" font-size="11" font-weight="600">Fact</text>
-  <text x="898.0" y="18" fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Arial,sans-serif" font-size="11" font-weight="600">A wildlife technician, Richard Thomas, took the famous tongue-twister “How much wood would a woodchuck chuck if a woodchuck could chuck wood” and calculated a rough estimate of what the answer would …</text>
+  <text x="549.4000000000001" y="18" fill="#fff" text-anchor="middle" font-family="DejaVu Sans,Verdana,Arial,sans-serif" font-size="11" font-weight="600">When Jorge Garcia first got the part on LOST as Hurley, he lost a total of 30 pounds in weight before filming started</text>
 </svg>
