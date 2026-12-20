@@ -7,18 +7,14 @@
 
 <h2 align="center"> About me</h2>
 
-- 💬 Ask me about: IoT
-- 📫 reach me: via mail
-- 😄 Pronouns: He/Him
+- 💬 Professional Operational Technology Programmer
+- 📫 Reach me via mail on jonddeck@gmail.com or de.decker.jonas@hotmail.com
+- 😄 Pronouns He/Him
+- 🦾 Always in for a tech talk
 
 <h2 align="center"> Fact of The Day</h2>
 <p align="center">
 <img width="99%" src="https://raw.githubusercontent.com/jonddeck/jonddeck/main/fact-badge.svg" alt="Daily Fact"/>
-</p>
-
-<h2 align="center">📊 Coding Statistics</h2>
-<p align="center">
-<img width="99%" src="https://raw.githubusercontent.com/jonddeck/jonddeck/main/github-metrics.svg" alt="GitHub Metrics, coding habits, contribution calendar"/>
 </p>
 
 <br />
@@ -70,6 +66,11 @@
 <a href="https://unity.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> 
 <a href="https://unrealengine.com/" target="_blank"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
 
+
+<h2 align="center">📊 Coding Statistics</h2>
+<p align="center">
+<img width="99%" src="https://raw.githubusercontent.com/jonddeck/jonddeck/main/github-metrics.svg" alt="GitHub Metrics, coding habits, contribution calendar"/>
+</p>
 
 
 <!-- Comments -->
