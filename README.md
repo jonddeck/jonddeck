@@ -12,9 +12,48 @@
 - 😄 Pronouns He/Him
 - 🦾 Always in for a tech talk
 
-<h2 align="center"> Fact of The Day</h2>
-<p align="center">
-<img width="99%" src="https://raw.githubusercontent.com/jonddeck/jonddeck/main/fact-badge.svg" alt="Daily Fact"/>
+<h2 align="center">Supported Manufacturers</h2>
+
+<p align="left"> 
+<a href="https://www.arduino.cc/" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/arduino/default.svg" alt="arduino" width="40" height="40"/> </a>
+<a href="https://www.abb.com/global/en" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/abb/default.svg" alt="abb" width="40" height="40"/> </a>
+
+
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/bandr-automation/default.svg" alt="b&r" width="40" height="40"/> </a>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/siemens/default.svg" alt="siemens" width="40" height="40"/> </a>
+
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/schneider-electric/default.svg" alt="schneider-electric" width="40" height="40"/> </a>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/bosch/default.svg" alt="bosch" width="40" height="40"/> </a>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/mitsubishi-heavy/default.svg" alt="mitsubishi" width="40" height="40"/> </a>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/honeywell/default.svg" alt="honeywell" width="40" height="40"/> </a>
+
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/hitachi/default.svg" alt="hitachi" width="40" height="40"/> </a>
+
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/general-electric/default.svg" alt="general-electric" width="40" height="40"/> </a>
+
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/toshiba/default.svg" alt="honeywell" width="40" height="40"/> </a>
+
+& Many more
+
+<h2 align="center">Supported Technologies</h2>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/ros/default.svg" alt="ros" width="40" height="40"/> </a>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/bambu-lab/default.svg" alt="bambu-lab" width="40" height="40"/> </a>
+
+& More
+
+<h2 align="center">Supported IT Hardware & Drivers</h2>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/amd/default.svg" alt="amd" width="40" height="40"/> </a>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/nvidia/default.svg" alt="nvidia" width="40" height="40"/> </a>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/intel/default.svg" alt="intel" width="40" height="40"/> </a>7
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/msi/default.svg" alt="msi" width="40" height="40"/> </a>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/cisco/default.svg" alt="cisco" width="40" height="40"/> </a>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/raspberry-pi/default.svg" alt="raspberry-pi" width="40" height="40"/> </a>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/texas-instruments/default.svg" alt="texas-instruments" width="40" height="40"/> </a>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/microsoft/default.svg" alt="microsoft" width="40" height="40"/> </a>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/ubuntu/default.svg" alt="ubuntu" width="40" height="40"/> </a>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/red-hat/default.svg" alt="red-hat" width="40" height="40"/> </a>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/android/default.svg" alt="android" width="40" height="40"/> </a>
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/ios/default.svg" alt="iOS" width="40" height="40"/> </a>
 </p>
 
 <br />
@@ -66,6 +105,10 @@
 <a href="https://unity.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> 
 <a href="https://unrealengine.com/" target="_blank"> <img src="https://raw.githubusercontent.com/kenangundogan/fontisto/036b7eca71aab1bef8e6a0518f7329f13ed62f6b/icons/svg/brand/unreal-engine.svg" alt="unreal" width="40" height="40"/> </a> </p>
 
+<h2 align="center"> Fact of The Day</h2>
+<p align="center">
+<img width="99%" src="https://raw.githubusercontent.com/jonddeck/jonddeck/main/fact-badge.svg" alt="Daily Fact"/>
+</p>
 
 <h2 align="center">📊 Coding Statistics</h2>
 <p align="center">
