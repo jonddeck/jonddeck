@@ -17,20 +17,14 @@
 <p align="left"> 
 <a href="https://www.arduino.cc/" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/arduino/default.svg" alt="arduino" width="40" height="40"/> </a>
 <a href="https://www.abb.com/global/en" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/abb/default.svg" alt="abb" width="40" height="40"/> </a>
-
-
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/bandr-automation/default.svg" alt="b&r" width="40" height="40"/> </a>
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/siemens/default.svg" alt="siemens" width="40" height="40"/> </a>
-
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/schneider-electric/default.svg" alt="schneider-electric" width="40" height="40"/> </a>
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/bosch/default.svg" alt="bosch" width="40" height="40"/> </a>
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/mitsubishi-heavy/default.svg" alt="mitsubishi" width="40" height="40"/> </a>
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/honeywell/default.svg" alt="honeywell" width="40" height="40"/> </a>
-
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/hitachi/default.svg" alt="hitachi" width="40" height="40"/> </a>
-
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/general-electric/default.svg" alt="general-electric" width="40" height="40"/> </a>
-
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/toshiba/default.svg" alt="honeywell" width="40" height="40"/> </a>
 
 & Many more
@@ -44,7 +38,7 @@
 <h2 align="center">Supported IT Hardware & Drivers</h2>
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/amd/default.svg" alt="amd" width="40" height="40"/> </a>
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/nvidia/default.svg" alt="nvidia" width="40" height="40"/> </a>
-<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/intel/default.svg" alt="intel" width="40" height="40"/> </a>7
+<a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/intel/default.svg" alt="intel" width="40" height="40"/> </a>
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/msi/default.svg" alt="msi" width="40" height="40"/> </a>
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/cisco/default.svg" alt="cisco" width="40" height="40"/> </a>
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/raspberry-pi/default.svg" alt="raspberry-pi" width="40" height="40"/> </a>
