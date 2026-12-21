@@ -12,7 +12,7 @@
 - 😄 Pronouns He/Him
 - 🦾 Always in for a tech talk
 
-<h2 align="center">Supported Manufacturers</h2>
+<h2 align="center">Manufacturers</h2>
 
 <p align="left"> 
 <a href="https://www.arduino.cc/" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/arduino/default.svg" alt="arduino" width="40" height="40"/> </a>
@@ -29,13 +29,13 @@
 
 & Many more
 
-<h2 align="center">Supported Technologies</h2>
+<h2 align="center">Technologies</h2>
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/ros/default.svg" alt="ros" width="40" height="40"/> </a>
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/bambu-lab/default.svg" alt="bambu-lab" width="40" height="40"/> </a>
 
 & More
 
-<h2 align="center">Supported IT Hardware & Drivers</h2>
+<h2 align="center">IT Hardware & Drivers</h2>
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/amd/default.svg" alt="amd" width="40" height="40"/> </a>
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/nvidia/default.svg" alt="nvidia" width="40" height="40"/> </a>
 <a href="" target="_blank"> <img src="https://cdn.jsdelivr.net/npm/@thesvg/static@latest/dist/svg/intel/default.svg" alt="intel" width="40" height="40"/> </a>
@@ -52,7 +52,7 @@
 
 <br />
 
-<h2 align="center"> Certifications (private)</h2>
+<h2 align="center"> Certifications</h2>
 
 -  Claude Academy: Claude 101
 -  Foundational C# with Microsoft
