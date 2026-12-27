@@ -7,7 +7,7 @@
 
 <h2 align="center"> About me</h2>
 
-- 💬 Professional Operational Technology Programmer
+- 💬 Professional Industrial Information Technology Programmer
 - 📫 Reach me via mail on jonddeck@gmail.com or de.decker.jonas@hotmail.com
 - 😄 Pronouns He/Him
 - 🦾 Always in for a tech talk
